@@ -1,0 +1,49 @@
+.here{
+   font-size: 64px;
+    font-family: "poppins";
+    text-align: center;
+    margin-top: 57px;
+    background-color: #f0f0f0;
+}
+ h1{
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 57px;
+}
+h6{
+     font-size: 3em;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 57px;
+}
+h6 span{
+    color: aqua;
+}
+p{
+    font-size: 24px;
+    font-family: "poppins, sans-serif";
+    text-align: center;
+    margin: 24px auto 0;
+    width: 792px;
+    
+
+}
+main a {
+    font-size: 20x;
+    text-decoration: none;
+    background-color: #333;
+    width: 180px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+     border-radius: 36px;
+    margin: 64px auto 0;
+    color: #f0f0f0;
+    
+}
+
+main a:hover{
+    background-color: aqua;
+}
