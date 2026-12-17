@@ -2,12 +2,35 @@
   display: flex;
   height: 100vh;
 }
+.logo {
+display: flex;
+align-items: center;
+gap: 12px;
+font-weight: bold;
+font-size: 20px;
+
+}
+.logo-icon {
+ background: #3978df;
+ padding: 10px 14px;
+ border-radius: 9px;
+}
+
+
 .painel-marca {
-  width: 50%;
+  width: 620px;
+  height: 900px;
+  justify-content: space-between;
   background: #1a1a2e;
   color: white;
+  padding: 56px 170.5px 64px;
 }
 .area-formulario {
   width: 50%;
   background: white;
+}
+
+h1{
+  padding-top: 270.5px;
+  padding-bottom: 233.5px;
 }
