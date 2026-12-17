@@ -1,0 +1,13 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+}
+.painel-marca {
+  width: 50%;
+  background: #1a1a2e;
+  color: white;
+}
+.area-formulario {
+  width: 50%;
+  background: white;
+}
