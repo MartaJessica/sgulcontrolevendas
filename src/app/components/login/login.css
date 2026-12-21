@@ -1,36 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .login-container {
   display: flex;
-  height: 100vh;
-}
-.logo {
-display: flex;
-align-items: center;
-gap: 12px;
-font-weight: bold;
-font-size: 20px;
-
-}
-.logo-icon {
- background: #3978df;
- padding: 10px 14px;
- border-radius: 9px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
 }
 
+/* Painel esquerdo */
 
-.painel-marca {
-  width: 620px;
-  height: 900px;
-  justify-content: space-between;
-  background: #1a1a2e;
-  color: white;
-  padding: 56px 170.5px 64px;
-}
-.area-formulario {
+.brand-panel {
   width: 50%;
-  background: white;
+  background: #171b2e;
+  color: white;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-h1{
-  padding-top: 270.5px;
-  padding-bottom: 233.5px;
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logo-icon {
+  background: #3978df;
+  padding: 10px 14px;
+  border-radius: 9px;
+}
+.logo-text span{
+  color: #8FA0C2;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brand-content {
+  max-width: 480px;
+  margin: auto 0;
+}
+
+.tag {
+  color: #70a5ff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.brand-content h1 {
+  font-size: 36px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.brand-content p {
+  color: #b7bdce;
+  line-height: 1.7;
+}
+
+.highlight {
+  background: #242c45;
+  padding: 20px;
+  margin-top: 35px;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+.highlight small,
+.highlight span {
+  color: #b7bdce;
+}
+
+.highlight h2 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.brand-panel footer {
+  color: #9299ae;
+  font-size: 12px;
+}
+
+/* Painel direito */
+
+.form-panel {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  background: #ffffff;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 390px;
+}
+
+.login-form h2 {
+  font-size: 27px;
+  color: #20243a;
+  margin-bottom: 10px;
+}
+
+.login-form p {
+  color: #858b99;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.login-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form form > label {
+  margin: 15px 0 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  padding: 14px;
+  border: 1px solid #dddfe5;
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #3978df;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.remember {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.form-options a {
+  color: #3978df;
+  text-decoration: none;
+}
+
+.login-form button {
+  padding: 14px;
+  background: #3978df;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-form button:hover {
+  background: #2863c4;
+}
+
+.security {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+  color: #9299a5;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .brand-panel,
+  .form-panel {
+    width: 100%;
+  }
+
+  .brand-panel {
+    min-height: 420px;
+    padding: 30px;
+  }
+
+  .brand-content h1 {
+    font-size: 27px;
+  }
+
+  .form-panel {
+    min-height: 500px;
+  }
 }
