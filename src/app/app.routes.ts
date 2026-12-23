@@ -10,7 +10,8 @@ export const routes: Routes = [
     { path: 'home', component: Home },
     { path: 'about', component: About},
     { path: 'sidebar', component: Sidebar},
-    { path: 'login', component: Login},
+    { path: 'home', component: Login},
+    
   
 
     

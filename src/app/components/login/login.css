@@ -25,8 +25,9 @@
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-weight: bold;
+  gap: 10px;
+  color: white;
+  font-family: Arial, sans-serif;
   font-size: 20px;
 }
 
@@ -62,24 +63,6 @@
 .brand-content p {
   color: #b7bdce;
   line-height: 1.7;
-}
-
-.highlight {
-  background: #242c45;
-  padding: 20px;
-  margin-top: 35px;
-  border-radius: 10px;
-  width: fit-content;
-}
-
-.highlight small,
-.highlight span {
-  color: #b7bdce;
-}
-
-.highlight h2 {
-  font-size: 30px;
-  margin: 10px 0;
 }
 
 .brand-panel footer {
