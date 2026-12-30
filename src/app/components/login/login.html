@@ -39,10 +39,10 @@
       <form>
 
         <label for="email">E-mail</label>
-        <input type="email" id="email" placeholder="seuemail@exemplo.com">
+        <input type="email" id="email" #email placeholder="seuemail@exemplo.com">
 
         <label for="password">Palavra-passe</label>
-        <input type="password" id="password" placeholder="Introduza a sua palavra-passe">
+        <input type="password" id="password" #password placeholder="Introduza a sua palavra-passe">
 
         <div class="form-options">
           <label class="remember">
@@ -52,8 +52,11 @@
 
           <a href="#">Esqueceu a palavra-passe?</a>
         </div>
+        @if (erro()) {
+       <p role="alert" style="color: #c0392b;">{{ erro() }}</p>
+       }
 
-        <button type="button" (click)="entrar()">Entrar</button>
+        <button type="button" (click)="entrar(email.value, password.value)">Entrar</button>
 
       </form>
 

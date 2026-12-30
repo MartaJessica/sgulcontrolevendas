@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { Router } from '@angular/router';
+import { AuthService } from '../../services/auth.service';
 
 @Component({
   selector: 'app-login',
@@ -8,9 +9,20 @@ import { Router } from '@angular/router';
   styleUrl: './login.css',
 })
 export class Login {
-  constructor(private router: Router) {}
+  private router = inject(Router);
+  private auth = inject(AuthService);
 
-  entrar() {
-    this.router.navigate(['/sidebar']);
+  erro = signal('');
+
+  entrar(email: string, password: string) {
+    this.erro.set('');
+
+    this.auth.login({ email, password }).subscribe({
+      next: () => this.router.navigate(['/sidebar']),
+      error: (e) => {
+        console.error(e);
+        this.erro.set('Não foi possível entrar (erro ' + e.status + ').');
+      },
+    });
   }
 }
